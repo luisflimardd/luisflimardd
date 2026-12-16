@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Luis Felipe — Software, Security and Innovation</title>
+<desc id="desc">Banner profissional do fundador da Solydis, com fundo azul escuro e detalhes em ciano.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111e"/><stop offset="1" stop-color="#142d40"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b8d7ea" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="#7dd3fc" opacity=".24" stroke-width="1.5"><path d="M820 48H1035L1140 153V285M868 17V95H992L1094 197V330M1200 78H1130L1066 142V239H958L915 282H800"/><circle cx="1035" cy="48" r="5"/><circle cx="992" cy="95" r="5"/><circle cx="1066" cy="239" r="5"/><circle cx="915" cy="282" r="5"/></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="64" y="63" font-size="16" font-weight="600" fill="#7dd3fc" letter-spacing="4">SOLYDIS / TECHNOLOGY</text>
+<text x="60" y="155" font-size="78" font-weight="750" fill="#f8fafc" letter-spacing="-3">Luis Felipe</text>
+<text x="65" y="200" font-size="24" fill="#c1d6e8">Software • Security • Cloud • AI</text>
+<path d="M65 228H705" stroke="#456477" stroke-width="1"/><rect x="65" y="227" width="115" height="3" rx="1" fill="url(#line)"/>
+<text x="65" y="271" font-size="18" fill="#9bb5c9">Founder at Solydis</text>
+<text x="1135" y="295" font-size="15" fill="#7dd3fc" text-anchor="end" letter-spacing="2">BUILD / SECURE / EVOLVE</text></g></svg>
