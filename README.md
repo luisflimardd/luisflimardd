@@ -67,6 +67,14 @@ Iniciativa de desenvolvimento de soluções digitais para empresas: aplicações
 
 Acompanhe minha evolução, contribuições e projetos públicos no [GitHub](https://github.com/luisflimardd).
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luisflimardd/luisflimardd/snake-output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luisflimardd/luisflimardd/snake-output/github-contribution-grid-snake.svg" />
+    <img alt="Cobrinha animada do histórico de contribuições no GitHub" src="https://raw.githubusercontent.com/luisflimardd/luisflimardd/snake-output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
 ---
 
 <div align="center">
